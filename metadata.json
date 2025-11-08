@@ -1,0 +1,5 @@
+{
+  "name": "Giancarlo GALEANDRO 1.4",
+  "description": "Un'applicazione che utilizza l'AI per generare immagini da testo, rimuovere lo sfondo, oggetti indesiderati o aree selezionate da un'immagine.",
+  "requestFramePermissions": []
+}
